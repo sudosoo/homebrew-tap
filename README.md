@@ -10,4 +10,4 @@ brew install --cask sudosoo/tap/mdnotes
 |---|---|
 | `mdnotes` | [mdNotes](https://github.com/sudosoo/mdnotes) — Markdown shortcuts, `/` commands and search for Apple Notes |
 
-The `mdnotes` cask is added with the first release.
+Requires macOS 14 or later. The app is signed with Developer ID and notarized by Apple.
